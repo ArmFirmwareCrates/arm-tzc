@@ -1,0 +1,613 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12dc821d_e9d978de",
+        "filename": "Cargo.toml",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "These should be single words. I suggest having `\"memory\", \"security\"` keywords instead of this one.",
+      "range": {
+        "startLine": 12,
+        "startChar": 33,
+        "endLine": 12,
+        "endChar": 58
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4b86cae_73ccd762",
+        "filename": "Cargo.toml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Please `default-features \u003d false` to allow `no_std`.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4874aed_4a381c02",
+        "filename": "Cargo.toml",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Same as line 20.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "abea9014_5e3535f2",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "`rust-spmc` -\u003e `arm-firmware-crates`",
+      "range": {
+        "startLine": 32,
+        "startChar": 108,
+        "endLine": 32,
+        "endChar": 117
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0d7730a_1c10c7ef",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Please move the impl blocks right after the type definitions.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c24a4365_2c5d7b08",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Add `safe_mmio::SharedMmioPointer` instead of full path.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef7a44e8_177f2800",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Please add `#[repr(transparent)]` to all register definitions. This guarantees that the binary representation of the type will be the same as the internal type.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb2d496f_1c3244dd",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Use `utils::get_bit` here and below.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39a1e41f_c2b76e6b",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "This should be `non_secure` to follow register\u0027s structure.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "379197d1_df44af50",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Please add `#[repr(C, align(4))]` to register block structures. This enforces binary layout to be the same as in C.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ea3b763_ecef2eba",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "There\u0027s no need for using `Result` if the function always returns `Ok`.\nSame goes to the functions below.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0ac37518_334ee7ee",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Please remove `get_` prefix here and below.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6182ce0_bab97251",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "This value comes from the peripheral. If it returns an unexpected value, it is ok to panic, it is either a version of the peripheral that is not supported by the driver of something completely wrong. Panicking eliminates the need for using `Result`. The same applies to the functions below.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71cb7d51_33ad8d77",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "This derive is unused. By removing it, you can also remove `num_enum` completely so we can keep the number of dependencies at minimum.",
+      "range": {
+        "startLine": 167,
+        "startChar": 44,
+        "endLine": 167,
+        "endChar": 60
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62f7a7a7_9586d20c",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "No need for result here and below.",
+      "range": {
+        "startLine": 180,
+        "startChar": 42,
+        "endLine": 180,
+        "endChar": 48
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27c8768a_f8ca272d",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "These asserts can be simplified to `index \u003c 4`. This way the some functions can be converted to `const fn`. (`.contains` is not `const`).",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58b6a71c_682bf7b5",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "#repr(transparent)",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c5dc8c0_39c6c618",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "No need for `Result`.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae490bef_84a93add",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "`#repr(transparent)`",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6dfe3b1_db4d08c1",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "The getter(index) should return a `GateKeeperStatus` value for a given index.\nThe setter(index, status) should follow these steps:\n* Read the gate keeper register\n* Set the request value to status for the given index.\n* Write gate keeper register\n* Wait in busy loop until status is not set as requested.",
+      "range": {
+        "startLine": 312,
+        "startChar": 0,
+        "endLine": 318,
+        "endChar": 5
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ff97d7f_dfb71e10",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Only return `Some` for indexes \u003c `build_config.no_of_regions`.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5415ae74_a1540d7f",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Pass `build_config.address_width` to the `TzcRegion`. Same in line 359.",
+      "range": {
+        "startLine": 350,
+        "startChar": 52,
+        "endLine": 350,
+        "endChar": 53
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "17a5d085_e9f7dbc7",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "This struct should have an address mask or a bit width field.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4bbd0f40_48029f0f",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "`use safe_mmio::[..]` instead of full path. Same for line 18.",
+      "range": {
+        "startLine": 13,
+        "startChar": 21,
+        "endLine": 13,
+        "endChar": 49
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27583806_9d2e4c66",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Missing `#[repr(C, align(4))]`",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ced8387b_09f623b4",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "`#[repr(transparent)]`",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8db94be8_de81478d",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "It is likely that the application would want to have a `const` array of region descriptors that it wants to set in the TZC. Each region descriptor would contain:\n* Memory range (`Range\u003cu64\u003e`)\n* Region attributes\n* Region ID access value\n\nThis requires a way to create all these field in a `const` way, so `RegionAttributesRegister::new` and `RegionIDAccessRegister::new` should be `const. `for item in slice` does fly with const, but a classic `while` can work.\n\nSince we these struct would be used for pure storage too, I suggest dropping the `Register` suffixes.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e98a9b82_d8fd1833",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "`#[repr(transparent)]`",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0fdf19ed_bf88973e",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Add asserts for checking index. Same goes for the rest of the similar functions.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "69547bd3_7fd23929",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "No need for `Result` here and below.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60097a31_045a7c04",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Add an assert for checking:\n* Bits 11:0 are zero.\n* 31:N+1 bits are zero, based on the variable mentioned in line 13.\nSame for `set_region_top_address`.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ddab533_e8b839f9",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "This can be an assert to, someone is trying to write region 0.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "911afe22_57ac1e3d",
+        "filename": "src/utils.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-02T12:12:29Z",
+      "side": 1,
+      "message": "Datasheets typically describe bitfields as `MSB:LSB`. I suggest following the same pattern here: `msb: u32, lsb: u32`. This would make it easier to check the callers of this function against the datasheet.",
+      "range": {
+        "startLine": 15,
+        "startChar": 45,
+        "endLine": 15,
+        "endChar": 63
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    }
+  ]
+}
