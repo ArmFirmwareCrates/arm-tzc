@@ -24,6 +24,30 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "27403761_e1457a0a",
+        "filename": "Cargo.toml",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12dc821d_e9d978de",
+      "range": {
+        "startLine": 12,
+        "startChar": 33,
+        "endLine": 12,
+        "endChar": 58
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e4b86cae_73ccd762",
@@ -41,6 +65,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3432492_8ade8826",
+        "filename": "Cargo.toml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e4b86cae_73ccd762",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d4874aed_4a381c02",
@@ -54,6 +96,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Same as line 20.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e44d9668_f5c04938",
+        "filename": "Cargo.toml",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d4874aed_4a381c02",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -81,6 +141,30 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "eadcaf4e_5c76e00c",
+        "filename": "README.md",
+        "patchSetId": 1
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "abea9014_5e3535f2",
+      "range": {
+        "startLine": 32,
+        "startChar": 108,
+        "endLine": 32,
+        "endChar": 117
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b0d7730a_1c10c7ef",
@@ -94,6 +178,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Please move the impl blocks right after the type definitions.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b752e85f_01f7ba98",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b0d7730a_1c10c7ef",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -115,6 +217,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "92cc7fb7_0754034e",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c24a4365_2c5d7b08",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ef7a44e8_177f2800",
@@ -128,6 +248,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Please add `#[repr(transparent)]` to all register definitions. This guarantees that the binary representation of the type will be the same as the internal type.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c5dbaf5_d60579f4",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ef7a44e8_177f2800",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -149,6 +287,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b535757a_16121635",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cb2d496f_1c3244dd",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "39a1e41f_c2b76e6b",
@@ -166,6 +322,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2ddb51e_8ce4d48e",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "39a1e41f_c2b76e6b",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "379197d1_df44af50",
@@ -179,6 +353,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Please add `#[repr(C, align(4))]` to register block structures. This enforces binary layout to be the same as in C.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "502968c3_26eac436",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "379197d1_df44af50",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -217,6 +409,42 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "25201bac_7d1007a7",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0ac37518_334ee7ee",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "43f85acf_45beb2ab",
+        "filename": "src/fail.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5ea3b763_ecef2eba",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d6182ce0_bab97251",
@@ -230,6 +458,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "This value comes from the peripheral. If it returns an unexpected value, it is ok to panic, it is either a version of the peripheral that is not supported by the driver of something completely wrong. Panicking eliminates the need for using `Result`. The same applies to the functions below.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f30bf60_ab880bf6",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 109,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6182ce0_bab97251",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -257,6 +503,30 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "488f348a_dd32eabb",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71cb7d51_33ad8d77",
+      "range": {
+        "startLine": 167,
+        "startChar": 44,
+        "endLine": 167,
+        "endChar": 60
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "62f7a7a7_9586d20c",
@@ -270,6 +540,30 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "No need for result here and below.",
+      "range": {
+        "startLine": 180,
+        "startChar": 42,
+        "endLine": 180,
+        "endChar": 48
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b377d68b_50302e1b",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "62f7a7a7_9586d20c",
       "range": {
         "startLine": 180,
         "startChar": 42,
@@ -317,6 +611,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "57339b07_3f88092a",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "I think this is superseeded by your comment on #318 ?",
+      "parentUuid": "cc053beb_bb13cb9c",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "58b6a71c_682bf7b5",
         "filename": "src/lib.rs",
         "patchSetId": 1
@@ -328,6 +640,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "#repr(transparent)",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73fb6dd6_bf43ca46",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 227,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "58b6a71c_682bf7b5",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -349,6 +679,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e5ec398_b43c684f",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c5dc8c0_39c6c618",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ae490bef_84a93add",
@@ -362,6 +710,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "`#repr(transparent)`",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16a0e4dc_8bc393f0",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 275,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ae490bef_84a93add",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -391,6 +757,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c64333b9_33ef688a",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "I see your point, but what\u0027s bothering me is that it makes it impossible to request several changes at the same time. But I don\u0027t know if it actually is a pertinent question ?",
+      "parentUuid": "d6dfe3b1_db4d08c1",
+      "range": {
+        "startLine": 312,
+        "startChar": 0,
+        "endLine": 318,
+        "endChar": 5
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2ff97d7f_dfb71e10",
         "filename": "src/lib.rs",
         "patchSetId": 1
@@ -402,6 +792,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Only return `Some` for indexes \u003c `build_config.no_of_regions`.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a5bf218_8c18cf49",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ff97d7f_dfb71e10",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -419,6 +827,30 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Pass `build_config.address_width` to the `TzcRegion`. Same in line 359.",
+      "range": {
+        "startLine": 350,
+        "startChar": 52,
+        "endLine": 350,
+        "endChar": 53
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f67c0551_5fd5b3e1",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 350,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "I passed an address mask instead, as per your comment on `src/region.rs#13`. I think this is a bit more efficient that way.",
+      "parentUuid": "5415ae74_a1540d7f",
       "range": {
         "startLine": 350,
         "startChar": 52,
@@ -469,6 +901,48 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4aa8a5e_04c11cf6",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4bbd0f40_48029f0f",
+      "range": {
+        "startLine": 13,
+        "startChar": 21,
+        "endLine": 13,
+        "endChar": 49
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87d5a4e3_0ed433e2",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "I added an address mask. If I understand well, it should be used to check the address given to `set_*_address` for the `TzcRegionMut` and to mask the values returned by the read (as the [31:N-32] bits are SBZ and not MBZ) ?",
+      "parentUuid": "17a5d085_e9f7dbc7",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "27583806_9d2e4c66",
@@ -482,6 +956,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Missing `#[repr(C, align(4))]`",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b349766a_9bbcee5c",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "27583806_9d2e4c66",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -503,6 +995,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "375b7c69_736e50df",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ced8387b_09f623b4",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8db94be8_de81478d",
@@ -516,6 +1026,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "It is likely that the application would want to have a `const` array of region descriptors that it wants to set in the TZC. Each region descriptor would contain:\n* Memory range (`Range\u003cu64\u003e`)\n* Region attributes\n* Region ID access value\n\nThis requires a way to create all these field in a `const` way, so `RegionAttributesRegister::new` and `RegionIDAccessRegister::new` should be `const. `for item in slice` does fly with const, but a classic `while` can work.\n\nSince we these struct would be used for pure storage too, I suggest dropping the `Register` suffixes.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae9522d2_3b047650",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8db94be8_de81478d",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -537,6 +1065,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "68d6fd8f_39624d32",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e98a9b82_d8fd1833",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0fdf19ed_bf88973e",
@@ -550,6 +1096,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Add asserts for checking index. Same goes for the rest of the similar functions.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5600aa2_0d1cac82",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 125,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0fdf19ed_bf88973e",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -571,6 +1135,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cdf7b31c_4812e6e4",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "69547bd3_7fd23929",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "60097a31_045a7c04",
@@ -584,6 +1166,24 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Add an assert for checking:\n* Bits 11:0 are zero.\n* 31:N+1 bits are zero, based on the variable mentioned in line 13.\nSame for `set_region_top_address`.",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f95842f0_0c5c0078",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 194,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "60097a31_045a7c04",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
@@ -605,6 +1205,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c47fab10_bb30c710",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 195,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8ddab533_e8b839f9",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "911afe22_57ac1e3d",
@@ -618,6 +1236,30 @@
       "writtenOn": "2025-09-02T12:12:29Z",
       "side": 1,
       "message": "Datasheets typically describe bitfields as `MSB:LSB`. I suggest following the same pattern here: `msb: u32, lsb: u32`. This would make it easier to check the callers of this function against the datasheet.",
+      "range": {
+        "startLine": 15,
+        "startChar": 45,
+        "endLine": 15,
+        "endChar": 63
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "073e403b_d89ce50e",
+        "filename": "src/utils.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-03T09:43:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "911afe22_57ac1e3d",
       "range": {
         "startLine": 15,
         "startChar": 45,
