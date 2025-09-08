@@ -627,6 +627,24 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "17276b3b_2ec24b82",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-08T14:33:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "57339b07_3f88092a",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "58b6a71c_682bf7b5",
@@ -769,6 +787,30 @@
       "side": 1,
       "message": "I see your point, but what\u0027s bothering me is that it makes it impossible to request several changes at the same time. But I don\u0027t know if it actually is a pertinent question ?",
       "parentUuid": "d6dfe3b1_db4d08c1",
+      "range": {
+        "startLine": 312,
+        "startChar": 0,
+        "endLine": 318,
+        "endChar": 5
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e18993e3_91558e52",
+        "filename": "src/lib.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 318,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-08T14:33:24Z",
+      "side": 1,
+      "message": "For now it is fine this way. These functions are likely to be called once on boot/system suspend wakeup, so such minor overhead should not cause any problem.",
+      "parentUuid": "c64333b9_33ef688a",
       "range": {
         "startLine": 312,
         "startChar": 0,
@@ -939,6 +981,48 @@
       "side": 1,
       "message": "I added an address mask. If I understand well, it should be used to check the address given to `set_*_address` for the `TzcRegionMut` and to mask the values returned by the read (as the [31:N-32] bits are SBZ and not MBZ) ?",
       "parentUuid": "17a5d085_e9f7dbc7",
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "605deb9f_f8892338",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-08T14:33:24Z",
+      "side": 1,
+      "message": "\u003e Done",
+      "parentUuid": "a4aa8a5e_04c11cf6",
+      "range": {
+        "startLine": 13,
+        "startChar": 21,
+        "endLine": 13,
+        "endChar": 49
+      },
+      "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d37d90ad_55d76cd6",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 1000159
+      },
+      "writtenOn": "2025-09-08T14:33:24Z",
+      "side": 1,
+      "message": "In both base and top addresses the top bits are SBZ, so the peripheral most likely ignores them. However it is worth having an assert for this to catch possible invalid configuration values. Same goes to the lower reserved bits accordingly.\nThe implementation looks correct.",
+      "parentUuid": "87d5a4e3_0ed433e2",
       "revId": "8c1c84ec1af73d27405d6b0a11f9e256a16189dd",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
