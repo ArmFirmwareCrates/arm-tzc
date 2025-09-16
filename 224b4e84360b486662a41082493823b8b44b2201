@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a70893b_0c04a910",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000160
+      },
+      "writtenOn": "2025-09-16T10:05:14Z",
+      "side": 1,
+      "message": "Two small comments for the readme. Code LGTM.",
+      "revId": "224b4e84360b486662a41082493823b8b44b2201",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "11da482d_6c03b632",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1000160
+      },
+      "writtenOn": "2025-09-16T10:05:14Z",
+      "side": 1,
+      "message": "The file is called `LICENSE-Apache-2.0`",
+      "range": {
+        "startLine": 26,
+        "startChar": 54,
+        "endLine": 26,
+        "endChar": 68
+      },
+      "revId": "224b4e84360b486662a41082493823b8b44b2201",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cf7134b_76709651",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1000160
+      },
+      "writtenOn": "2025-09-16T10:05:14Z",
+      "side": 1,
+      "message": "The maintainers section is missing here. Please copy it from one of our other crates, this should be uniform across the arm-firmware-crates project.",
+      "revId": "224b4e84360b486662a41082493823b8b44b2201",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    }
+  ]
+}
