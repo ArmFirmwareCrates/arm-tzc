@@ -41,6 +41,30 @@
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b25bc2d4_650e67a6",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-17T09:14:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "11da482d_6c03b632",
+      "range": {
+        "startLine": 26,
+        "startChar": 54,
+        "endLine": 26,
+        "endChar": 68
+      },
+      "revId": "224b4e84360b486662a41082493823b8b44b2201",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9cf7134b_76709651",
@@ -54,6 +78,24 @@
       "writtenOn": "2025-09-16T10:05:14Z",
       "side": 1,
       "message": "The maintainers section is missing here. Please copy it from one of our other crates, this should be uniform across the arm-firmware-crates project.",
+      "revId": "224b4e84360b486662a41082493823b8b44b2201",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "01fbfebf_da6a45ed",
+        "filename": "README.md",
+        "patchSetId": 6
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 1001773
+      },
+      "writtenOn": "2025-09-17T09:14:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9cf7134b_76709651",
       "revId": "224b4e84360b486662a41082493823b8b44b2201",
       "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
     }
