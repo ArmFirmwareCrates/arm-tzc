@@ -1,0 +1,8 @@
+Code-Review+1: Bálint Dobszay <balint.dobszay@arm.com>
+Code-Review+2: Kis Imre <imre.kis@arm.com>
+Submitted-by: Kis Imre <imre.kis@arm.com>
+Submitted-at: Fri, 19 Sep 2025 14:26:39 +0000
+Reviewed-on: https://review.trustedfirmware.org/c/arm-firmware-crates/arm-tzc/+/42429
+Comments-Total: 78
+Project: arm-firmware-crates/arm-tzc
+Branch: refs/heads/main
