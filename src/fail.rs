@@ -1,5 +1,6 @@
 // SPDX-FileCopyrightText: Copyright The arm-tzc Contributors.
 // SPDX-License-Identifier: MIT OR Apache-2.0
+
 use safe_mmio::{SharedMmioPointer, field_shared, fields::ReadPure};
 use zerocopy::{FromBytes, Immutable, IntoBytes, KnownLayout};
 
