@@ -17,7 +17,7 @@ use safe_mmio::{
 use zerocopy::{FromBytes, Immutable, IntoBytes, KnownLayout};
 
 pub use crate::fail::{FailAccessDirection, FailControlRegister, FailIDRegister, TzcFail};
-pub use crate::region::{RegionAttributes, RegionIDAccess, TzcRegion, TzcRegionMut};
+pub use crate::region::{RegionAttributes, RegionIDAccess, SecureAccess, TzcRegion, TzcRegionMut};
 use crate::{
     fail::FailRegisters,
     region::RegionRegisters,
