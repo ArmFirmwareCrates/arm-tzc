@@ -419,7 +419,8 @@ impl<'a> Tzc<'a> {
             let regions = field_shared!(self.regs, region_registers);
             regions.get(idx).map(|regs| TzcRegion {
                 regs,
-                address_width_mask: ((1 << config.address_width()) - 1),
+                address_width_mask: ((1_u64.unbounded_shl(config.address_width() as u32))
+                    .wrapping_sub(1)),
             })
         } else {
             None
@@ -436,7 +437,8 @@ impl<'a> Tzc<'a> {
             regions.take(idx).map(|regs| TzcRegionMut {
                 regs,
                 addresses_writable: idx != 0,
-                address_width_mask: ((1 << config.address_width()) - 1),
+                address_width_mask: ((1_u64.unbounded_shl(config.address_width() as u32))
+                    .wrapping_sub(1)),
             })
         } else {
             None
@@ -603,6 +605,24 @@ pub(crate) mod tests {
         run(0b1_1111, &mut regs);
         run(0b0_0000, &mut regs);
         run(0b0_1100, &mut regs);
+    }
+
+    #[test]
+    fn build_config_64_bit_address_region() {
+        let mut regs = FakeTZCRegisters::new();
+
+        // Testing address mask calculation with 64 bit addresses.
+        regs.reg_write(0x000, 0b0000_0000_0000_0000_0011_1111_0000_1000);
+
+        let mut tzc = regs.tzc_for_test();
+
+        let region = tzc.region(1);
+        assert!(region.is_some());
+        assert_eq!(u64::MAX, region.unwrap().address_width_mask);
+
+        let region = tzc.region_mut(1);
+        assert!(region.is_some());
+        assert_eq!(u64::MAX, region.unwrap().address_width_mask);
     }
 
     #[test]
