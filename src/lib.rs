@@ -1,5 +1,6 @@
 // SPDX-FileCopyrightText: Copyright The arm-tzc Contributors.
 // SPDX-License-Identifier: MIT OR Apache-2.0
+
 #![no_std]
 #![doc = include_str!("../README.md")]
 #![deny(clippy::undocumented_unsafe_blocks)]
