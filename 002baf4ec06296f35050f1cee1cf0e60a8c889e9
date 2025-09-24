@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a7db35d_9953a307",
+        "filename": "src/region.rs",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1000160
+      },
+      "writtenOn": "2025-09-24T08:25:38Z",
+      "side": 1,
+      "message": "Please update the comment",
+      "revId": "002baf4ec06296f35050f1cee1cf0e60a8c889e9",
+      "serverId": "8f6f209b-db1a-4cbf-aa44-c8bc30e9bfda"
+    }
+  ]
+}
