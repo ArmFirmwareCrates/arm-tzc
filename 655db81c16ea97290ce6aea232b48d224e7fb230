@@ -1,0 +1,7 @@
+Code-Review+1: Ludovic Mermod <ludovic.mermod@arm.com>
+Code-Review+2: Bálint Dobszay <balint.dobszay@arm.com>
+Submitted-by: Bálint Dobszay <balint.dobszay@arm.com>
+Submitted-at: Wed, 24 Sep 2025 10:44:59 +0000
+Reviewed-on: https://review.trustedfirmware.org/c/arm-firmware-crates/arm-tzc/+/43403
+Project: arm-firmware-crates/arm-tzc
+Branch: refs/heads/main
