@@ -153,7 +153,7 @@ impl<'reg> GateKeeperMut<'reg> {
     /// See [GateKeeper::status].
     pub fn status(&self) -> GateKeeperStatus {
         GateKeeper {
-            reg: *self.reg,
+            reg: self.reg.as_shared(),
             index: self.index,
         }
         .status()

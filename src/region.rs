@@ -220,9 +220,9 @@ pub struct TzcRegionMut<'regs> {
 
 impl<'a> TzcRegionMut<'a> {
     #[inline(always)]
-    fn as_shared(&self) -> TzcRegion<'a> {
+    fn as_shared(&self) -> TzcRegion<'_> {
         TzcRegion {
-            regs: *self.regs,
+            regs: self.regs.as_shared(),
             address_width_mask: self.address_width_mask,
         }
     }
